@@ -2,7 +2,7 @@
 ## Real Time Detection and Identification of Bird Songs
 
 * [[Features|Features]]
-* Prerequisites
+* [[Prerequisites|Prerequisites]]
 * Installation
 * Setup
 * Detection Filters
