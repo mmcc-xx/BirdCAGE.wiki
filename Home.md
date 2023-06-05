@@ -6,4 +6,5 @@
 * [[Installation|Installation]]
 * Setup
 * Detection Filters
+* Notifications
 * MQTT
