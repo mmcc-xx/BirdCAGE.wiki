@@ -3,7 +3,7 @@
 
 * [[Features|Features]]
 * [[Prerequisites|Prerequisites]]
-* Installation
+* [[Installation|Installation]]
 * Setup
 * Detection Filters
 * MQTT
