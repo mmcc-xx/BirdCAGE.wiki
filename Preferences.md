@@ -1,10 +1,9 @@
 # Preferences
-You've got the software running. Now its time to set up your preferences and stream settings. If something goes awry, see the troubleshooting section below.
+You've got the software running. Now its time to set up your preferences. If something goes awry, see the troubleshooting section below.
 
 First, open up a browser and go to http://youripaddress:7008. You should see the front page of the app, but there won't be any recent detections or anything listed in the detections summary.
 
-## Preferences
-Go to the Settings menu, and select Preferences.
+Now, go to the Settings menu, and select Preferences.
 You'll be greeted by a Login page. The user name is "admin", and the default password is "password".
 You'll then get to a page much like this one:
 
@@ -26,3 +25,4 @@ Set these values. Here's what they all mean:
 Hit Set Preferences when you have these values the way you want them. No need to hit "Apply Preferences..." now since we haven't set up any streams yet.
 
 Now would be a good time to change the admin password in the section below.
+
