@@ -7,5 +7,5 @@
 * [[Preferences|Preferences]]
 * [[Stream Settings|Stream Settings]]
 * [[Detection Filters|Detection Filters]]
-* Notifications
+* [[Notifications|Notifications]]
 * MQTT
