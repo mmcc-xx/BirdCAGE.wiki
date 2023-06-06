@@ -26,3 +26,11 @@ Hit Set Preferences when you have these values the way you want them. No need to
 
 Now would be a good time to change the admin password in the section below.
 
+## Troubleshooting
+Did the above not work?
+
+See if you can go to whatever you set as your API_SERVER_URL in your browser. You should see a (very incomplete) UI of API documentation. If not, the back end / API server is not exposed to the network correctly or the docker-compose file isn't configured correctly. Or both.
+
+If that works, go back to the Preferences page, hit F12 and see if there are any client side scripting errors. All of the API calls are done in client side scripting in the browser to keep things snappy. If you are accessing the Web UI through a name via a reverse proxy, that name needs to be added to the CORS_ORIGINS environment variable in docker-compose.yml, you need to set a name for the back end/API server, and that name needs to be specified in the API_SERVER_URL environment variable in docker-compose.yml.
+
+Still not working? Open an Issue or start a Discussion. Someone will be along shortly to help.
