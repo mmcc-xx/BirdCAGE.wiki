@@ -6,6 +6,6 @@
 * [[Installation|Installation]]
 * [[Preferences|Preferences]]
 * [[Stream Settings|Stream Settings]]
-* Detection Filters
+* [[Detection Filters|Detection Filters]]
 * Notifications
 * MQTT
