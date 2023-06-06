@@ -1,4 +1,4 @@
-# Setup
+# Preferences
 You've got the software running. Now its time to set up your preferences and stream settings. If something goes awry, see the troubleshooting section below.
 
 First, open up a browser and go to http://youripaddress:7008. You should see the front page of the app, but there won't be any recent detections or anything listed in the detections summary.
