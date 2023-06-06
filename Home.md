@@ -8,4 +8,4 @@
 * [[Stream Settings|Stream Settings]]
 * [[Detection Filters|Detection Filters]]
 * [[Notifications|Notifications]]
-* MQTT
+* [[MQTT|MQTT]]
