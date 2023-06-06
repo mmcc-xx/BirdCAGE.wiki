@@ -4,7 +4,8 @@
 * [[Features|Features]]
 * [[Prerequisites|Prerequisites]]
 * [[Installation|Installation]]
-* Setup
+* [[Preferences|Preferences]]
+* Stream Settings
 * Detection Filters
 * Notifications
 * MQTT
