@@ -18,4 +18,4 @@ The payload of the message is a JSON document with fields for...
 * StreamName
 * ImportanceLevel (again this is log, record or alert)
 
-For record or alert level detections, it will also include a field called MP3 that contains the recording, in MP3 format with base64 encoding applied. 
+For record or alert level detections, if you specified in your Preferences to include recordings, it will also include a field called MP3 that contains the recording, in MP3 format with base64 encoding applied. 
