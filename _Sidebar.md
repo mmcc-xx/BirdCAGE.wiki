@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 [[Features|Features]]
 
 [[Prerequisites|Prerequisites]]
