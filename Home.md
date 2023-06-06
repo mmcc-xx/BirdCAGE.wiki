@@ -1,5 +1,5 @@
 # BirdCAGE
-## Real Time Detection and Identification of Bird Songs
+**Real Time Detection and Identification of Bird Songs**
 
 * [[Features|Features]]
 * [[Prerequisites|Prerequisites]]
