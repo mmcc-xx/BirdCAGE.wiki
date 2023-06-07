@@ -7,4 +7,4 @@ Now it is time to tell the app where to get some audio. Go to the Settings menu 
 * **Protocol:** Specify whether this is an http, rtsp, rtmp or YouTube stream.
 * **Transport:** For rtsp only, it is necessary to specify if it is a UDP or TCP based stream. I think most are TCP, but I'm honestly not really sure.
 
-Then, hit the Create Stream button. Once you've done that, click the Apply Preferences and Stream Settings button. Once you see the word "Applied" the application should be running. Go back to the main page, and as birds are detected, you'll see them listed there along with a spectrogram.
+Then, hit the Create Stream button. Once you've done that, ~~click the Apply Preferences and Stream Settings button. Once you see the word "Applied" the application should be running.~~ take the app down with `docker-compose down` and restart it with `docker-compose up -d`. (The change I implemented to allow preferences to change without restarting was pretty much a disaster). Go back to the main page, and as birds are detected, you'll see them listed there along with a spectrogram.
