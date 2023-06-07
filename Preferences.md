@@ -4,7 +4,7 @@ You've got the software running. Now its time to set up your preferences. If som
 First, open up a browser and go to http://youripaddress:7008. You should see the front page of the app, but there won't be any recent detections or anything listed in the detections summary.
 
 Now, go to the Settings menu, and select Preferences.
-You'll be greeted by a Login page. The user name is "admin", and the default password is "password".
+You'll be greeted by a Login page. The user name is "admin", and the default password is "birdcage".
 You'll then get to a page much like this one:
 
 ![Preferences screenshot](https://raw.githubusercontent.com/mmcc-xx/BirdCAGE/main/screenshots/preferences.jpg)
