@@ -20,3 +20,5 @@ The payload of the message is a JSON document with fields for...
 * Occurrence (the likelihood of the species appearing in your location according to the analysis engine)
 
 For record or alert level detections, if you specified in your Preferences to include recordings, it will also include a field called MP3 that contains the recording, in MP3 format with base64 encoding applied. 
+
+The publications have the "retain" flag set, so your broker should hold on to the most recent publication for any given topic which you'll receive when you connect to the broker.
