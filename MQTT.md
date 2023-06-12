@@ -17,5 +17,6 @@ The payload of the message is a JSON document with fields for...
 * TimeStamp
 * StreamName
 * ImportanceLevel (again this is log, record or alert)
+* Occurrence (the likelihood of the species appearing in your location according to the analysis engine)
 
 For record or alert level detections, if you specified in your Preferences to include recordings, it will also include a field called MP3 that contains the recording, in MP3 format with base64 encoding applied. 
