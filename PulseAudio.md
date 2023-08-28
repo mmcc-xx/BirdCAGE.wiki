@@ -6,7 +6,7 @@ This is what I did to get it working on an Ubuntu 22.04 host machine. I imagine 
 
 * Install pulseaudio. It came by default in my OS installation so that was easy. An easy way to check if you already have it is to run ` pulseaudio --version` from the command line. If you don't, you'll want to `sudo apt install pulseaudio`
 * Get a command line session as the user that runs the docker containers. Add the user account the audio user group - `sudo usermod -a -G audio your_username` - then log out and log in again to get it to stick.
-* Restart pulseaudion by executing `pulseaudion --kill` followed by `pulseaudio --start`
+* Restart pulseaudio by executing `pulseaudio --kill` followed by `pulseaudio --start`
 * Run `pactl list cards` to make sure you see your audio device. If you don't you're on your own to figure that out. If you do, check the listed Active Profile to make sure it lists something that indicates it will take sound input. Mine was initially `output:analog-stereo` which does not allow for recording. If you are in the same boat, change with a command like `pactl set-card-profile 1 output:analog-stereo+input:analog-stereo`. The 1 in the command is the number of the device assigned by pulseaudio that you would have seen in the output of `pactl list cards`
 * Next, run `pactl list sources` to find the name of your source. Mine was alsa_input.pci-0000_00_1b.0.analog-stereo - maybe it'll be something like that. If it says "monitor" in the name, that is not what you want. That provides a way of listening to what is on one of the outputs. In the output of `pcatl list sources` you should see something like 
 ```
@@ -28,7 +28,7 @@ and sing a little tune into your microphone. Play back the wav and if you hear t
 load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1;172.16.0.0/12 auth-anonymous=1  
 ```
 If your docker network is configured different from the default, you'll need to change 172.16.0.0/12 to whatever is appropriate in your case.
-* Then restart pulseaudio again by executing `pulseaudion --kill` followed by `pulseaudio --start`
+* Then restart pulseaudio again by executing `pulseaudio --kill` followed by `pulseaudio --start`
 * Shutdown BirdCAGE with a `docker-compose down` in you birdcage directory. Make sure you have the environment variable PULSE_SERVER set in your docker-compose file. The value in the docker-compose.yml in the repository ` PULSE_SERVER=172.17.0.1` should be fine unless you have changed the defaults for how docker does its networking.
 * Start BirdCAGE back up with `docker-compose up -d`
 * Go into Stream Settings and add a stream with the PulseAudio Source protocol type. In the address field, put the same name you used in your ffmpeg test above. Transport doesn't matter.
