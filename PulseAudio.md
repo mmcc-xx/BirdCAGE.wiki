@@ -35,3 +35,15 @@ If your docker network is configured different from the default, you'll need to 
 * Hit the Apply Preferences and Stream Settings button, and if you've lived a good life and your ancestors are proud of you, in a few seconds you'll be capturing audio from your sound card.
 
 Whew.
+
+Oh. No? Doesn't work? Here are some more things to try:
+* See if things basically work inside of the docker container. While it's running, use this to get a shell:
+```
+docker exec -it birdcage-birdcage_backend-1 bash
+# inside the container...
+pcatl list sources
+```
+* If it seems to work for a while and then stop, try commenting this out from `/etc/pulse/default.pa`:
+```
+load-module module-suspend-on-idle
+```
